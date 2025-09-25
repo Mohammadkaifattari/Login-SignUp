@@ -46,6 +46,7 @@ function SignIn(event) {
 
     var InputEmail = document.getElementById("given-email").value;
     var InputPassword = document.getElementById("given-password").value;
+    event.target.reset()
 
     var found = false;
 
